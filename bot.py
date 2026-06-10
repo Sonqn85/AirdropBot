@@ -356,7 +356,7 @@ async def today(update: Update, context: ContextTypes.DEFAULT_TYPE):
         total_projects = len(projects)
 
         top_projects = "\n".join(
-            [f"• {p}" for p in projects[:5]]
+            [f"• {p}" for p in projects
         )
 
         message = (
